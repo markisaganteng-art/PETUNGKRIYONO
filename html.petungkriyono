@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hutan Petungkriyono - Curug Bajing</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <!-- NAVBAR -->
+  <nav>
+    <div class="logo">Hutan<span>Petungkriyono</span></div>
+    <ul>
+      <li><a href="#home">Beranda</a></li>
+      <li><a href="#about">Tentang</a></li>
+      <li><a href="#destinasi">Destinasi</a></li>
+      <li><a href="#contact">Kontak</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1>Pesona <span>Hutan Petungkriyono</span></h1>
+      <p>Tempat di mana alam berbisik lembut lewat gemericik air <b>Curug Bajing</b> dan kesejukan udara hutan tropis.</p>
+      <a href="#destinasi" class="cta">Jelajahi Sekarang</a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <img src="img/hutan.jpg" alt="Hutan Petungkriyono">
+    <div class="about-text">
+      <h2>Tentang Hutan Petungkriyono</h2>
+      <p>Hutan Petungkriyono adalah kawasan konservasi alam yang terletak di Kabupaten Pekalongan, Jawa Tengah. Kawasan ini dikenal sebagai surga hijau yang masih alami, penuh dengan keanekaragaman hayati dan udara yang sejuk.</p>
+      <p>Ikon utamanya adalah <b>Curug Bajing</b>, air terjun setinggi ±75 meter yang dikelilingi pepohonan rimbun dan tebing-tebing megah, menjadikannya tempat favorit wisatawan untuk bersantai dan berfoto.</p>
+    </div>
+  </section>
+
+  <!-- DESTINASI -->
+  <section class="destinasi" id="destinasi">
+    <h2>Destinasi Unggulan</h2>
+    <p>Petungkriyono menyajikan berbagai keindahan alam yang memanjakan mata dan menenangkan hati.</p>
+
+    <div class="destinasi-container">
+      <div class="card">
+        <img src="img/curug-bajing.jpg" alt="Curug Bajing">
+        <h3>Curug Bajing</h3>
+        <p>Air terjun dengan pemandangan lembah dan suara gemericik yang menenangkan. Cocok untuk healing dan fotografi alam.</p>
+      </div>
+
+      <div class="card">
+        <img src="img/hutan.jpg" alt="Hutan Tropis">
+        <h3>Jelajah Hutan</h3>
+        <p>Susuri jalur hutan alami yang menyimpan banyak flora dan fauna endemik khas Jawa Tengah.</p>
+      </div>
+
+      <div class="card">
+        <img src="img/sungai.jpg" alt="Sungai Petungkriyono">
+        <h3>Sungai Petungkriyono</h3>
+        <p>Menikmati kejernihan air sungai sambil merasakan kesejukan alam di sekitar lembah dan bebatuan alami.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- KONTAK -->
+  <section class="contact" id="contact">
+    <h2>Hubungi Kami</h2>
+    <p>Untuk informasi wisata dan kunjungan, hubungi pengelola <b>Desa Wisata Petungkriyono</b> atau datang langsung ke kawasan wisata Curug Bajing, Pekalongan.</p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 Hutan Petungkriyono | Dibuat oleh <a href="#">Risaidin</a></p>
+  </footer>
+</body>
+</html>
